@@ -4,7 +4,7 @@ Modular AI-powered design and development pipeline.
 
 ## Project status
 
-**Current stage:** Product Discovery  
+**Current stage:** Product Discovery + initial Figma exploration  
 **Version:** 0.1  
 **Date:** 2026-11-30  
 **Platform:** Web  
@@ -29,6 +29,8 @@ The product is designed as an educational experience. The MVP excludes real-mone
 - [Visual Direction](docs/03-visual-direction.md)
 - [Research Log](docs/04-research-log.md)
 - [Figma Handoff Brief](docs/05-figma-handoff.md)
+- [Cinematic Scroll Storyboard](docs/06-cinematic-scroll-storyboard.md)
+- [Figma Build Log](docs/07-figma-build-log.md)
 
 ## Design principle
 
@@ -45,6 +47,10 @@ The learning workspace should remain calm, fast, accessible, and task-focused.
 5. Z.ai implementation
 6. QA and validation
 
+## Current design artifacts
+
+- [Figma — MARKETVERSE Product & Visual Design](https://www.figma.com/design/87zVnmkO4KiEL4jAlk8u4m)
+
 ## Document status
 
-All documents in the first discovery package are **DRAFT** until reviewed and approved.
+All discovery and initial design materials are **DRAFT** until reviewed and approved. Figma currently contains the first editable public landing hero and learning-workspace dashboard. Remaining screens and the cinematic scroll storyboard are specified in the documents above.

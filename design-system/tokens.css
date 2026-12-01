@@ -1,0 +1,56 @@
+:root {
+  color-scheme: dark;
+
+  /* Color */
+  --mv-bg: #080B12;
+  --mv-surface: #111827;
+  --mv-surface-soft: #182234;
+  --mv-surface-raised: #1D293B;
+  --mv-text: #F3F6FA;
+  --mv-muted: #A7B3C4;
+  --mv-cyan: #75E6F5;
+  --mv-lime: #C7F36B;
+  --mv-violet: #A99BFF;
+  --mv-border: rgba(195, 211, 232, 0.14);
+  --mv-border-strong: rgba(195, 211, 232, 0.24);
+
+  /* Typography */
+  --mv-font-display: "Space Grotesk", "Arial", system-ui, sans-serif;
+  --mv-font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --mv-font-mono: "Geist Mono", "SFMono-Regular", Consolas, monospace;
+
+  /* Type scale */
+  --mv-text-xs: 0.72rem;
+  --mv-text-sm: 0.86rem;
+  --mv-text-base: 1rem;
+  --mv-text-lg: 1.15rem;
+  --mv-heading-sm: clamp(1.45rem, 2.2vw, 2rem);
+  --mv-heading-md: clamp(2.1rem, 4vw, 3.4rem);
+  --mv-heading-xl: clamp(3.2rem, 7vw, 6.8rem);
+
+  /* Spacing */
+  --mv-space-1: 0.5rem;
+  --mv-space-2: 1rem;
+  --mv-space-3: 1.5rem;
+  --mv-space-4: 2rem;
+  --mv-space-5: 3rem;
+  --mv-space-6: 4.5rem;
+  --mv-space-7: 6rem;
+  --mv-space-8: 8rem;
+
+  /* Shape */
+  --mv-radius-sm: 0.65rem;
+  --mv-radius-md: 1rem;
+  --mv-radius-lg: 1.75rem;
+  --mv-radius-pill: 999px;
+
+  /* Motion */
+  --mv-ease: cubic-bezier(0.2, 0.75, 0.2, 1);
+  --mv-duration-fast: 180ms;
+  --mv-duration-medium: 420ms;
+  --mv-duration-scene: 720ms;
+
+  /* Layout */
+  --mv-content: 84rem;
+  --mv-gutter: clamp(1.25rem, 5vw, 5rem);
+}

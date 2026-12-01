@@ -47,6 +47,15 @@ The learning workspace should remain calm, fast, accessible, and task-focused.
 5. Z.ai implementation
 6. QA and validation
 
+## Browser prototype
+
+A dependency-free cinematic scroll prototype is available in `prototype/`. It demonstrates the six-scene story, sticky visual stage, and fictional supply-change teaching control.
+
+- [Run the prototype](prototype/README.md)
+- [Open the page source](prototype/index.html)
+- [Design tokens](design-system/tokens.css)
+- [Prototype implementation notes](docs/08-scroll-prototype.md)
+
 ## Current design artifacts
 
 - [Figma — MARKETVERSE Product & Visual Design](https://www.figma.com/design/87zVnmkO4KiEL4jAlk8u4m)

@@ -219,7 +219,7 @@ h1, h2, h3, p { margin-top: 0; }
   .hero-art { min-height: 500px; }
   .story { grid-template-columns: 1fr; }
   .story__chapters { grid-column: 1; grid-row: 2; }
-  .story-stage { grid-column: 1; grid-row: 1; top: 90px; width: min(100%, 760px); margin: 0 auto 2rem; }
+  .story-stage { grid-column: 1; grid-row: 2; top: 90px; width: min(100%, 760px); margin: 0 auto 2rem; }
   .chapter { min-height: 58svh; max-width: 760px; }
   .pathways { grid-template-columns: 1fr; gap: 2rem; }
 }
@@ -236,7 +236,8 @@ h1, h2, h3, p { margin-top: 0; }
   .scroll-cue { bottom: 1.4rem; }
   .story { padding-top: 5rem; padding-bottom: 4rem; }
   .story__intro { padding-bottom: 2rem; }
-  .story-stage { position: relative; top: auto; min-height: 340px; height: 45svh; border-radius: 1.2rem; margin-bottom: 1rem; }
+  .story-stage { position: sticky; top: 74px; min-height: 340px; height: 45svh; border-radius: 1.2rem; margin-bottom: 1rem; z-index: 2; }
+  .story__chapters { grid-row: 2; position: relative; z-index: 1; padding-top: 48svh; }
   .stage-visual { height: calc(100% - 5.5rem); inset-block-start: 2.8rem; }
   .story-stage__top, .story-stage__bottom { left: 1rem; right: 1rem; }
   .chapter { min-height: 62svh; padding: 2.5rem 0; }

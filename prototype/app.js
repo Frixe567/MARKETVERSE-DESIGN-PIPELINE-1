@@ -2,7 +2,7 @@
   "use strict";
 
   const STORAGE_KEY = "marketverse.learning.v1";
-  const defaultState = { completedLessons: [], quizPassed: false };
+  const defaultState = { completedLessons: [], quizPassed: false, exploredConcepts: [] };
   let state = loadState();
   let toastTimer = null;
 
@@ -13,7 +13,8 @@
       const parsed = JSON.parse(raw);
       return {
         completedLessons: Array.isArray(parsed.completedLessons) ? parsed.completedLessons : [],
-        quizPassed: Boolean(parsed.quizPassed)
+        quizPassed: Boolean(parsed.quizPassed),
+        exploredConcepts: Array.isArray(parsed.exploredConcepts) ? [...new Set(parsed.exploredConcepts)] : []
       };
     } catch (error) {
       return { ...defaultState };
@@ -63,6 +64,10 @@
     }
     sidebar?.classList.remove("is-open");
     menuToggle?.setAttribute("aria-expanded", "false");
+    menuToggle?.setAttribute("aria-label", "Open navigation");
+    const pageTitle = document.getElementById("view-" + activeRoute)?.querySelector("h1");
+    pageTitle?.setAttribute("tabindex", "-1");
+    pageTitle?.focus({ preventScroll: true });
     window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     renderProgress();
   }
@@ -79,6 +84,7 @@
   menuToggle?.addEventListener("click", () => {
     const open = sidebar.classList.toggle("is-open");
     menuToggle.setAttribute("aria-expanded", String(open));
+    menuToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
   });
 
   function isLessonComplete() {
@@ -100,7 +106,7 @@
     const ring = document.getElementById("progressRing");
 
     if (lessons) lessons.textContent = complete ? "1" : "0";
-    if (concepts) concepts.textContent = complete ? "7" : "4";
+    if (concepts) concepts.textContent = String(4 + state.exploredConcepts.length);
     if (progress) progress.textContent = complete ? "13%" : "0%";
     if (moduleState) moduleState.textContent = complete ? "COMPLETED ✓" : "START ↗";
     if (progressValue) progressValue.textContent = complete ? "13%" : "0%";
@@ -190,7 +196,16 @@
     button.addEventListener("click", () => {
       const concept = concepts[button.dataset.concept];
       if (!concept) return;
-      conceptButtons.forEach(item => item.classList.toggle("is-selected", item === button));
+      conceptButtons.forEach(item => {
+        const selected = item === button;
+        item.classList.toggle("is-selected", selected);
+        item.setAttribute("aria-pressed", String(selected));
+      });
+      if (!state.exploredConcepts.includes(button.dataset.concept)) {
+        state.exploredConcepts.push(button.dataset.concept);
+        saveState();
+        renderProgress();
+      }
       document.getElementById("conceptCategory").textContent = concept.category;
       document.getElementById("conceptName").textContent = concept.name;
       document.getElementById("conceptDescription").textContent = concept.description;

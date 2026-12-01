@@ -4,7 +4,7 @@ Modular AI-powered design and development pipeline.
 
 ## Project status
 
-**Current stage:** Product Discovery + initial Figma exploration + browser concept prototype  
+**Current stage:** Product Discovery + initial Figma exploration + connected browser learning-workspace prototype  
 **Version:** 0.1  
 **Date:** 2026-11-30  
 **Platform:** Web  
@@ -33,6 +33,7 @@ The product is designed as an educational experience. The MVP excludes real-mone
 - [Figma Build Log](docs/07-figma-build-log.md)
 - [Browser Scroll Prototype](docs/08-scroll-prototype.md)
 - [Validation Plan](docs/09-validation-plan.md)
+- [Learning Workspace Design Specification](docs/10-learning-workspace-design-spec.md)
 
 ## Design principle
 

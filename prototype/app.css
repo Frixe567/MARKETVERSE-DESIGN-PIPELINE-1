@@ -287,3 +287,26 @@ a.module-row:hover { border-color: var(--mv-cyan); }
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* First implementation pass: visible states, touch support, and route focus. */
+.view[hidden] { display: none !important; }
+.view h1:focus { outline: 2px solid var(--mv-cyan); outline-offset: 7px; border-radius: 3px; }
+.workspace-nav__link:focus-visible,
+.mobile-menu:focus-visible,
+.concept-node:focus-visible,
+.quiz-options button:focus-visible,
+.button:focus-visible {
+  outline: 2px solid var(--mv-lime);
+  outline-offset: 4px;
+}
+.concept-node { touch-action: manipulation; }
+.concept-node[aria-pressed="true"] { border-color: var(--mv-lime); box-shadow: 0 0 0 2px rgba(199,243,107,.14), 0 10px 35px rgba(0,0,0,.2); }
+.mobile-menu { min-width: 44px; min-height: 44px; }
+.workspace-nav__link { min-height: 46px; }
+.quiz-options button { min-height: 48px; }
+@media (max-width: 680px) {
+  .sidebar { padding-top: max(24px, env(safe-area-inset-top)); padding-bottom: max(22px, env(safe-area-inset-bottom)); }
+  .workspace-content { padding-bottom: max(48px, env(safe-area-inset-bottom)); }
+  .range-control input { min-height: 30px; }
+  .concept-node { min-height: 42px; }
+}

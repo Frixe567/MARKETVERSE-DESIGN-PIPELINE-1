@@ -56,10 +56,13 @@ The learning workspace should remain calm, fast, accessible, and task-focused.
 
 ## Browser prototype
 
-A dependency-free cinematic scroll prototype is available in `prototype/`. It demonstrates the six-scene story, sticky visual stage, and fictional supply-change teaching control.
+A dependency-free prototype is available in `prototype/`. The public landing page demonstrates the six-scene cinematic story; the separate learning workspace includes lessons, a concept map, a two-variable Scenario Lab, glossary search, and locally saved progress.
 
 - [Run the prototype](prototype/README.md)
-- [Open the page source](prototype/index.html)
+- [Open the public landing page source](prototype/index.html)
+- [Open the learning workspace](prototype/app.html)
+- [Workspace styles](prototype/app.css)
+- [Workspace interactions](prototype/app.js)
 - [Design tokens](design-system/tokens.css)
 - [Prototype implementation notes](docs/08-scroll-prototype.md)
 

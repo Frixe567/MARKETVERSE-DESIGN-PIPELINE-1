@@ -13,7 +13,8 @@
       const parsed = JSON.parse(raw);
       return {
         completedLessons: Array.isArray(parsed.completedLessons) ? parsed.completedLessons : [],
-        quizPassed: Boolean(parsed.quizPassed)
+        quizPassed: Boolean(parsed.quizPassed),
+        exploredConcepts: Array.isArray(parsed.exploredConcepts) ? [...new Set(parsed.exploredConcepts)] : []
       };
     } catch (error) {
       return { ...defaultState };
@@ -64,12 +65,9 @@
     sidebar?.classList.remove("is-open");
     menuToggle?.setAttribute("aria-expanded", "false");
     menuToggle?.setAttribute("aria-label", "Open navigation");
-    if (activeRoute === "lesson") {
-      document.getElementById("lessonTitle")?.focus({ preventScroll: true });
-    } else {
-      document.getElementById("view-" + activeRoute)?.querySelector("h1")?.setAttribute("tabindex", "-1");
-      document.getElementById("view-" + activeRoute)?.querySelector("h1")?.focus({ preventScroll: true });
-    }
+    const pageTitle = document.getElementById("view-" + activeRoute)?.querySelector("h1");
+    pageTitle?.setAttribute("tabindex", "-1");
+    pageTitle?.focus({ preventScroll: true });
     window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     renderProgress();
   }

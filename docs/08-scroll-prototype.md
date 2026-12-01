@@ -70,3 +70,21 @@ Typography targets Space Grotesk for display and Inter for interface/body copy, 
 - Test scene changes on desktop and mobile, including reverse scroll.
 - Verify contrast, keyboard focus, screen-reader labels, and reduced-motion behavior.
 - Compare the Figma storyboard with the browser prototype and update both from the same scene definitions.
+
+
+## Learning workspace extension (2026-12-01)
+
+A second, separate browser entry point was added:
+- `prototype/app.html`
+- `prototype/app.css`
+- `prototype/app.js`
+
+It contains an Overview dashboard, structured Learn view, first Lesson with a knowledge check, Explore concept map, Scenario Labs, searchable Knowledge Base, and Progress view. The completed lesson is stored locally in the browser. The AI tutor is a visual placeholder and is not connected to a model or backend.
+
+The Scenario Lab uses the following illustrative linear equations:
+- Demand: Qd = 100 + D − P
+- Supply: Qs = 20 + S + P
+- Equilibrium price index: P = 40 + (D − S) / 2
+- Equilibrium quantity index: Q = 60 + (D + S) / 2
+
+Here D and S are fictional index shifts, and P and Q are indices. These outputs are teaching examples, not real-world estimates or forecasts.

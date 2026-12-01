@@ -43,3 +43,19 @@ If the Python launcher is unavailable, install Python or use another static file
 - `../design-system/tokens.css` — initial MARKETVERSE web tokens
 
 This is a concept prototype, not a production-ready learning platform. Authentication, lesson content, persistence, analytics, and the full Scenario Labs engine are not connected.
+
+
+## Learning workspace
+
+Open `http://localhost:8080/prototype/app.html` to explore the first connected product workspace.
+
+The workspace includes:
+- Overview dashboard
+- Starter learning path
+- First lesson with a knowledge check
+- Interactive concept map
+- Scenario Lab with supply and demand controls
+- Searchable glossary
+- Local learning progress
+
+Lesson completion is saved in this browser using localStorage. No account or backend is connected.

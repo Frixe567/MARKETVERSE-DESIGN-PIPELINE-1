@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080B12">
+  <meta name="description" content="Explore the forces shaping economies through visual stories, guided learning, and interactive experiments.">
+  <title>MARKETVERSE — The world is a system</title>
+  <link rel="stylesheet" href="../design-system/tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="story.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page-progress" aria-hidden="true"><span class="page-progress__fill" id="pageProgress"></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="MARKETVERSE home">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span>MARKETVERSE</span>
+    </a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="#story">Discover</a>
+      <a href="#pathways">Learn</a>
+      <a href="#lab">Labs</a>
+    </nav>
+    <a class="header-cta" href="#pathways">Get started <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="top" aria-labelledby="heroTitle">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="status-dot"></span> ECONOMIC SYSTEMS / REIMAGINED</p>
+        <h1 id="heroTitle">The world is a system.<br><span>Learn to read it.</span></h1>
+        <p class="hero__lead">Explore the forces shaping economies, markets, and everyday decisions — through visual stories, guided learning, and interactive experiments.</p>
+        <div class="button-row">
+          <a class="button button--primary" href="#story">Explore the system <span aria-hidden="true">↘</span></a>
+          <a class="button button--secondary" href="#pathways">How it works</a>
+        </div>
+        <p class="micro-note">NO EXPERIENCE REQUIRED <span>/</span> LEARN AT YOUR OWN DEPTH</p>
+      </div>
+
+      <div class="hero-art" aria-label="Abstract map of an interconnected economy">
+        <div class="hero-art__meta"><span>SYSTEM MAP / 001</span><span class="live-mark"><i></i> MODEL VIEW</span></div>
+        <svg class="hero-network" viewBox="0 0 640 520" role="img" aria-labelledby="heroSvgTitle heroSvgDesc">
+          <title id="heroSvgTitle">An interconnected economic system</title>
+          <desc id="heroSvgDesc">A central economy node connects production, people, trade, and institutions.</desc>
+          <defs>
+            <radialGradient id="coreGlow"><stop offset="0" stop-color="#75E6F5" stop-opacity=".42"/><stop offset="1" stop-color="#75E6F5" stop-opacity="0"/></radialGradient>
+            <linearGradient id="lineGlow"><stop stop-color="#75E6F5" stop-opacity=".05"/><stop offset=".5" stop-color="#75E6F5" stop-opacity=".7"/><stop offset="1" stop-color="#A99BFF" stop-opacity=".1"/></linearGradient>
+          </defs>
+          <circle cx="320" cy="250" r="205" fill="url(#coreGlow)"/>
+          <circle class="orbit orbit--one" cx="320" cy="250" r="184"/>
+          <circle class="orbit orbit--two" cx="320" cy="250" r="132"/>
+          <circle class="core-orb" cx="320" cy="250" r="48"/>
+          <g class="network-lines">
+            <path d="M92 174 L280 224 L470 112"/>
+            <path d="M320 298 L470 386 L545 280"/>
+            <path d="M280 270 L126 390"/>
+            <path d="M320 202 L320 86"/>
+            <path d="M320 298 L320 435"/>
+          </g>
+          <g class="network-points">
+            <circle class="point point--lime" cx="92" cy="174" r="9"/>
+            <circle class="point point--violet" cx="470" cy="112" r="7"/>
+            <circle class="point point--cyan" cx="545" cy="280" r="9"/>
+            <circle class="point point--violet" cx="126" cy="390" r="6"/>
+            <circle class="point point--lime" cx="320" cy="86" r="6"/>
+            <circle class="point point--cyan" cx="320" cy="435" r="7"/>
+          </g>
+          <g class="svg-labels">
+            <text x="52" y="153">PRODUCTION</text>
+            <text x="454" y="91">PEOPLE</text>
+            <text x="541" y="260">TRADE</text>
+            <text x="91" y="418">POLICY</text>
+            <text x="320" y="267" text-anchor="middle" class="svg-core-label">ECONOMY</text>
+          </g>
+        </svg>
+        <div class="hero-art__footer"><span>CONNECTED VARIABLES</span><div class="signal-bars"><i></i><i></i><i></i></div></div>
+      </div>
+      <a class="scroll-cue" href="#story"><span class="scroll-cue__line"></span><span>SCROLL TO EXPLORE THE SYSTEM</span><span>01 — 06</span></a>
+    </section>
+
+    <section class="story section-wrap" id="story" aria-label="The MARKETVERSE story">
+      <div class="story__intro">
+        <p class="eyebrow"><span class="status-dot"></span> A DIFFERENT WAY TO UNDERSTAND</p>
+        <h2>Complex ideas.<br><span>Visible connections.</span></h2>
+      </div>
+
+      <div class="story__chapters">
+        <article class="chapter is-active" data-scene="world" aria-current="step">
+          <p class="chapter__index">01 / THE WORLD</p>
+          <h3>The world is a system.</h3>
+          <p>Economic life is not a collection of isolated events. It is a living network of people, production, institutions, and exchange.</p>
+          <span class="chapter__hint">Keep scrolling to reveal the connections <b>↓</b></span>
+        </article>
+
+        <article class="chapter" data-scene="connections">
+          <p class="chapter__index">02 / THE CONNECTIONS</p>
+          <h3>Nothing moves alone.</h3>
+          <p>Follow the relationships between households, businesses, institutions, and trade. A change in one area can travel through the whole system.</p>
+          <span class="chapter__hint">One system. Many relationships <b>↓</b></span>
+        </article>
+
+        <article class="chapter" data-scene="mechanism">
+          <p class="chapter__index">03 / THE MECHANISM</p>
+          <h3>See what drives change.</h3>
+          <p>A model makes one relationship visible. Follow how supply and demand interact under clearly stated assumptions.</p>
+          <span class="chapter__hint">Models help us ask better questions <b>↓</b></span>
+        </article>
+
+        <article class="chapter chapter--experiment" data-scene="experiment" id="lab">
+          <p class="chapter__index">04 / THE EXPERIMENT</p>
+          <h3>Change one condition.</h3>
+          <p>Try a small learning experiment. Change a fictional supply assumption and compare the resulting equilibrium in this simplified model.</p>
+          <div class="experiment-control">
+            <label for="supplyRange">Supply level <output id="supplyOutput" for="supplyRange">−15%</output></label>
+            <input id="supplyRange" type="range" min="-30" max="0" step="5" value="-15">
+            <div class="range-ends"><span>LOWER</span><span>UNCHANGED</span></div>
+            <p class="experiment-control__result" id="scenarioExplanation" aria-live="polite">With demand held constant, a decrease in supply tends to raise the equilibrium price and lower the equilibrium quantity in this simplified model.</p>
+          </div>
+          <span class="chapter__hint">This is a teaching model, not a forecast <b>↓</b></span>
+        </article>
+
+        <article class="chapter" data-scene="path">
+          <p class="chapter__index">05 / YOUR LEARNING PATH</p>
+          <h3>Start with what you know.</h3>
+          <p>One learning universe. Choose approachable foundations or explore deeper analytical layers. Both paths connect to the same system.</p>
+          <span class="chapter__hint">Find your starting point <b>↓</b></span>
+        </article>
+
+        <article class="chapter" data-scene="enter">
+          <p class="chapter__index">06 / ENTER MARKETVERSE</p>
+          <h3>Understand the system.</h3>
+          <p>Bring curiosity into the learning space. Explore a concept, see how it works, and build your own understanding.</p>
+          <a class="text-link" href="#pathways">Explore learning paths <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+
+      <div class="story-stage" id="storyStage" data-scene="world">
+        <div class="story-stage__top"><span id="stageLabel">SYSTEM MAP / 001</span><span class="stage-counter" id="stageCounter">01 / 06</span></div>
+        <svg class="stage-visual" viewBox="0 0 700 570" role="img" aria-label="Animated diagram illustrating the current chapter">
+          <defs>
+            <radialGradient id="stageGlow"><stop offset="0" stop-color="#75E6F5" stop-opacity=".3"/><stop offset="1" stop-color="#75E6F5" stop-opacity="0"/></radialGradient>
+          </defs>
+          <g class="visual-group visual-group--world" data-visual="world">
+            <circle cx="350" cy="278" r="218" fill="url(#stageGlow)"/>
+            <circle class="orbit" cx="350" cy="278" r="196"/>
+            <circle class="orbit orbit--violet" cx="350" cy="278" r="142"/>
+            <circle class="core-orb" cx="350" cy="278" r="52"/>
+            <path class="network-path" d="M96 184 L308 246 L524 116 M350 226 L350 64 M394 316 L548 408 L594 262 M308 316 L126 430"/>
+            <circle class="point point--lime" cx="96" cy="184" r="10"/><circle class="point point--violet" cx="524" cy="116" r="8"/>
+            <circle class="point point--cyan" cx="594" cy="262" r="10"/><circle class="point point--violet" cx="126" cy="430" r="7"/>
+            <circle class="point point--lime" cx="350" cy="64" r="7"/><circle class="point point--cyan" cx="548" cy="408" r="8"/>
+            <text x="58" y="163">PRODUCTION</text><text x="500" y="94">PEOPLE</text><text x="573" y="242">TRADE</text><text x="94" y="458">POLICY</text>
+            <text class="core-label" x="350" y="295" text-anchor="middle">ECONOMY</text>
+          </g>
+          <g class="visual-group visual-group--connections" data-visual="connections">
+            <path class="network-path network-path--bright" d="M350 280 L150 150 M350 280 L552 150 M350 280 L560 438 M350 280 L148 438 M150 150 L552 150 M148 438 L560 438"/>
+            <circle class="node node--hub" cx="350" cy="280" r="62"/><text class="core-label" x="350" y="285" text-anchor="middle">ECONOMY</text>
+            <circle class="point point--lime" cx="150" cy="150" r="24"/><circle class="point point--violet" cx="552" cy="150" r="24"/>
+            <circle class="point point--cyan" cx="560" cy="438" r="24"/><circle class="point point--violet" cx="148" cy="438" r="24"/>
+            <text x="104" y="105">HOUSEHOLDS</text><text x="516" y="105">BUSINESSES</text><text x="523" y="486">INSTITUTIONS</text><text x="124" y="486">TRADE</text>
+          </g>
+          <g class="visual-group visual-group--mechanism" data-visual="mechanism">
+            <path class="axis" d="M104 470 V92 M104 470 H612"/>
+            <path class="curve curve--demand" d="M150 140 L548 430"/>
+            <path class="curve curve--supply" d="M150 430 L548 140"/>
+            <circle class="point point--cyan" cx="348" cy="286" r="10"/>
+            <path class="guide" d="M348 286 V470 M104 286 H348"/>
+            <text x="540" y="448" class="curve-label curve-label--demand">DEMAND</text>
+            <text x="530" y="132" class="curve-label curve-label--supply">SUPPLY</text>
+            <text x="56" y="106">PRICE</text><text x="544" y="508">QUANTITY</text>
+            <text x="348" y="534" text-anchor="middle">ILLUSTRATIVE EQUILIBRIUM</text>
+          </g>
+          <g class="visual-group visual-group--experiment" data-visual="experiment">
+            <path class="axis" d="M104 470 V92 M104 470 H612"/>
+            <path class="curve curve--demand" d="M150 140 L548 430"/>
+            <path class="curve curve--supply" d="M150 430 L548 140"/>
+            <path class="curve curve--supply curve--changed" id="changedSupplyCurve" d="M150 430 L548 140"/>
+            <circle class="point point--violet" cx="348" cy="286" r="10"/>
+            <circle class="point point--cyan" cx="318" cy="264" r="10"/>
+            <path class="guide" d="M318 264 V470 M104 264 H318"/>
+            <text x="520" y="448" class="curve-label curve-label--demand">DEMAND</text>
+            <text x="470" y="124" class="curve-label curve-label--lime">SUPPLY</text>
+            <text x="424" y="176" class="curve-label curve-label--cyan">SUPPLY −15%</text>
+            <text x="104" y="518">BASELINE</text><text x="476" y="518">CHANGED</text>
+          </g>
+          <g class="visual-group visual-group--path" data-visual="path">
+            <path class="network-path network-path--bright" d="M350 118 V226 M350 226 L166 350 M350 226 L536 350 M166 350 V438 M536 350 V438"/>
+            <circle class="point point--cyan" cx="350" cy="118" r="18"/><circle class="point point--lime" cx="166" cy="350" r="16"/><circle class="point point--violet" cx="536" cy="350" r="16"/>
+            <rect class="path-card" x="72" y="438" width="190" height="70" rx="14"/><rect class="path-card path-card--alt" x="440" y="438" width="190" height="70" rx="14"/>
+            <text x="167" y="480" text-anchor="middle" class="path-label">EXPLORER</text><text x="535" y="480" text-anchor="middle" class="path-label">ANALYST</text>
+            <text x="350" y="80" text-anchor="middle" class="curve-label curve-label--cyan">ONE LEARNING UNIVERSE</text>
+          </g>
+          <g class="visual-group visual-group--enter" data-visual="enter">
+            <circle class="orbit" cx="350" cy="264" r="206"/><circle class="orbit orbit--violet" cx="350" cy="264" r="156"/>
+            <circle class="core-orb core-orb--lime" cx="350" cy="264" r="70"/>
+            <text x="350" y="410" text-anchor="middle" class="enter-wordmark">MARKETVERSE</text>
+            <text x="350" y="448" text-anchor="middle">LEARN / VISUALIZE / EXPERIMENT / EXPLAIN</text>
+          </g>
+        </svg>
+        <div class="story-stage__bottom"><span>THE LIVING SYSTEM</span><div class="stage-dots" aria-hidden="true"><i class="is-current"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      </div>
+    </section>
+
+    <section class="pathways section-wrap" id="pathways">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="status-dot"></span> YOUR NEXT STEP</p>
+        <h2>One world.<br><span>Two ways to go deeper.</span></h2>
+        <p>Start with clear foundations or explore the analytical layers. You can move between both as your understanding grows.</p>
+      </div>
+      <div class="pathway-grid">
+        <article class="pathway-card">
+          <span class="pathway-card__tag">EXPLORER / FOUNDATIONS</span>
+          <div class="pathway-card__symbol pathway-card__symbol--cyan" aria-hidden="true">◉</div>
+          <h3>Build your foundations.</h3>
+          <p>Clear concepts, everyday examples, visual explanations, and guided practice — no prior knowledge needed.</p>
+          <a href="#top" class="text-link">Explore the basics <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="pathway-card pathway-card--accent">
+          <span class="pathway-card__tag">ANALYST / DEEPER LAYERS</span>
+          <div class="pathway-card__symbol pathway-card__symbol--violet" aria-hidden="true">⌘</div>
+          <h3>Explore the deeper layers.</h3>
+          <p>Assumptions, multi-variable models, data interpretation, and structured scenarios for curious minds.</p>
+          <a href="#lab" class="text-link">Enter a scenario <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing section-wrap">
+      <div class="closing__orb" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p class="eyebrow"><span class="status-dot"></span> THE LIVING SYSTEM</p>
+      <h2>Understand the world.<br><span>One connection at a time.</span></h2>
+      <a class="button button--primary" href="#top">Start exploring <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="brand" href="#top"><span class="brand__mark" aria-hidden="true"></span><span>MARKETVERSE</span></a>
+    <span>AN EDUCATIONAL EXPERIENCE / NOT FINANCIAL ADVICE</span>
+    <a href="#top">BACK TO TOP ↑</a>
+  </footer>
+</body>
+</html>

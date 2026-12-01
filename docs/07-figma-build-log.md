@@ -98,3 +98,12 @@ Typeface exploration: Space Grotesk for editorial display; Inter for interface a
 Further Figma edits were paused after the connected Figma MCP Starter plan reported that its tool-call limit had been reached. The file and the two pages above were created successfully and remain available. No further Figma changes are claimed in this build log.
 
 Continue once the Figma MCP call allowance is available. The project documentation in this repository is not blocked by that Figma tool limit.
+
+
+## Additional access finding — 2026-12-01
+
+The connected Figma identity was checked with the account-information tool. It reports a **View** seat on the team's **Starter** plan. The previous editing session also returned a Figma MCP Starter tool-call limit message.
+
+This means the next direct Figma editing pass is currently blocked by workspace access/quota, not by missing design specifications. To continue editing the existing file through the connected integration, the team needs an Editor-capable seat and available Figma MCP call allowance. Existing Figma pages remain available for viewing.
+
+The browser prototype and GitHub source work can continue independently.

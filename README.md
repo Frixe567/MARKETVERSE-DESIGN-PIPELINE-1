@@ -4,7 +4,7 @@ Modular AI-powered design and development pipeline.
 
 ## Project status
 
-**Current stage:** Product Discovery + initial Figma exploration  
+**Current stage:** Product Discovery + initial Figma exploration + browser concept prototype  
 **Version:** 0.1  
 **Date:** 2026-11-30  
 **Platform:** Web  
@@ -31,6 +31,8 @@ The product is designed as an educational experience. The MVP excludes real-mone
 - [Figma Handoff Brief](docs/05-figma-handoff.md)
 - [Cinematic Scroll Storyboard](docs/06-cinematic-scroll-storyboard.md)
 - [Figma Build Log](docs/07-figma-build-log.md)
+- [Browser Scroll Prototype](docs/08-scroll-prototype.md)
+- [Validation Plan](docs/09-validation-plan.md)
 
 ## Design principle
 
@@ -46,6 +48,11 @@ The learning workspace should remain calm, fast, accessible, and task-focused.
 4. Figma exploration and prototype
 5. Z.ai implementation
 6. QA and validation
+
+## Design system
+
+- [Shared Figma and web token guide](design-system/README.md)
+- [CSS tokens](design-system/tokens.css)
 
 ## Browser prototype
 
